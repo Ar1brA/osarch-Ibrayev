@@ -1,0 +1,15 @@
+=== 1: current folder === 
+C:\dojo
+=== 5: home folder and computer name === 
+C:\Users\arman DESKTOP-KDMJPO1 
+=== 7: count .dll files in System32 === 
+3441
+=== 8: IPv4 and default gateway === 
+   IPv4 Address. . . . . . . . . . . : 10.0.2.3
+   Default Gateway . . . . . . . . . : 10.0.2.1
+=== 9: MAC address === 
+
+Physical Address    Transport Name                                            
+=================== ==========================================================
+08-00-27-6B-CB-68   \Device\Tcpip_{1FDAD4AE-A605-4431-8668-EDBA19FAC1A9}      
+
